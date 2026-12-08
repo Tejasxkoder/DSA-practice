@@ -60,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0525-contiguous-array](https://github.com/Tejasxkoder/DSA-practice/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Tejasxkoder/DSA-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0994-rotting-oranges](https://github.com/Tejasxkoder/DSA-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Tejasxkoder/DSA-practice/tree/main/2256-minimum-average-difference/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0238-product-of-array-except-self](https://github.com/Tejasxkoder/DSA-practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0525-contiguous-array](https://github.com/Tejasxkoder/DSA-practice/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Tejasxkoder/DSA-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Tejasxkoder/DSA-practice/tree/main/2256-minimum-average-difference/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
